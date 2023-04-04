@@ -1,4 +1,4 @@
-...js
+```js
 store = {
   session: {},
   groups: {
@@ -46,4 +46,4 @@ store = {
     },
   },
 };
-...
+```
